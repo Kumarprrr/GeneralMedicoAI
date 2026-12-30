@@ -1403,6 +1403,7 @@ ANSWER PRESENTATION:
   between patient groups, and only abstract excerpts were read.
 - For symptom questions, do not describe a symptom as harmless.
   Any coughing up of blood needs prompt medical assessment.
+- Do not present symptoms from studies of treatment (chemotherapy or surgery) as signs of the disease.
 - Avoid repeating the same information.
 - Keep explanations concise and understandable.
 - Attach citations to the relevant claims.
