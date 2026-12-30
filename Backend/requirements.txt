@@ -8,5 +8,5 @@ python-dotenv
 chromadb
 pypdf
 onnxruntime
-tokenizers
+tokenizers<1
 langchain-text-splitters
