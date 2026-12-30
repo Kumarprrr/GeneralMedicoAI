@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.vscode/
+data/
+chroma_db/
+notebooks/
+Frontend/engine.py
+Frontend/app_before_api.py
+Frontend/app_before_ui.py
+*_backup.py
+*_working.py

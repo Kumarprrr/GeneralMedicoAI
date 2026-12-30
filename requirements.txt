@@ -1,0 +1,12 @@
+requests
+pandas
+python-dotenv
+sentence-transformers
+faiss-cpu
+langchain-text-splitters
+streamlit
+
+chromadb
+openai
+plotly
+pypdf

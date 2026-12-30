@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+numpy
+pandas
+python-dotenv
+chromadb
+pypdf
+sentence-transformers
+langchain-text-splitters
