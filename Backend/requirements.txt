@@ -7,5 +7,6 @@ pandas
 python-dotenv
 chromadb
 pypdf
-sentence-transformers
+onnxruntime
+tokenizers
 langchain-text-splitters

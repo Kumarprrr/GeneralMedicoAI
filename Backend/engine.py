@@ -44,7 +44,24 @@ import chromadb
 from dotenv import load_dotenv
 from pypdf import PdfReader
 
-from sentence_transformers import SentenceTransformer
+from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
+
+
+class SentenceTransformer:
+    """Same MiniLM model, run with ONNX instead of PyTorch to save memory."""
+
+    def __init__(self, *args, **kwargs):
+        self._model = ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
+
+    def encode(self, texts, **kwargs):
+        single = isinstance(texts, str)
+        items = [texts] if single else list(texts)
+        rows = []
+        for i in range(0, len(items), 8):  # small batches use less memory
+            rows.extend(self._model(items[i:i + 8]))
+        vectors = np.array(rows, dtype="float32")
+        return vectors[0] if single else vectors
+
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 
