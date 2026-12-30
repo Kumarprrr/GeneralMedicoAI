@@ -1,0 +1,12 @@
+streamlit
+requests
+numpy
+pandas
+plotly
+python-dotenv
+chromadb
+pypdf
+onnxruntime
+tokenizers<1
+langchain-text-splitters
+pysqlite3-binary; sys_platform == "linux"
